@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Alerta: Medidores Inteligentes</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Anton&family=Roboto:wght@300;400;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --color-warning: #ffd700;
+        --color-danger: #ff4444;
+        --color-dark: #1a1a1a;
+        --color-light: #f4f4f4;
+      }
+      body {
+        font-family: "Roboto", sans-serif;
+        background-color: var(--color-dark);
+        color: var(--color-light);
+      }
+      .font-anton {
+        font-family: "Anton", sans-serif;
+      }
+      .text-shadow-danger {
+        text-shadow: 2px 2px 0px #000;
+      }
+      .vampire-glow {
+        animation: pulse-red 2s infinite;
+      }
+      @keyframes pulse-red {
+        0% {
+          box-shadow: 0 0 0 0 rgba(255, 68, 68, 0.7);
+        }
+        70% {
+          box-shadow: 0 0 0 10px rgba(255, 68, 68, 0);
+        }
+        100% {
+          box-shadow: 0 0 0 0 rgba(255, 68, 68, 0);
+        }
+      }
+      .card-gradient {
+        background: linear-gradient(145deg, #2a2a2a, #222);
+        border: 1px solid #333;
+      }
+      .arrow-down {
+        width: 0;
+        height: 0;
+        border-left: 20px solid transparent;
+        border-right: 20px solid transparent;
+        border-top: 20px solid var(--color-warning);
+        margin: 0 auto;
+      }
+    </style>
+  </head>
+  <body class="min-h-screen flex flex-col items-center justify-center p-4">
+    <!-- Contenedor Principal de la Infografía -->
+    <main
+      class="max-w-2xl w-full bg-neutral-900 rounded-xl overflow-hidden shadow-2xl border-2 border-yellow-500"
+    >
+      <!-- Cabecera de Alerta -->
+      <header
+        class="bg-yellow-500 text-black p-6 text-center relative overflow-hidden"
+      >
+        <div
+          class="absolute top-0 left-0 w-full h-full opacity-10 bg-[url('https://www.transparenttextures.com/patterns/diagmonds-light.png')]"
+        ></div>
+        <div class="relative z-10">
+          <span
+            class="inline-block bg-black text-yellow-500 px-3 py-1 font-bold text-sm tracking-widest mb-2 rounded uppercase"
+            >Alerta Ciudadana</span
+          >
+          <h1 class="font-anton text-4xl md:text-6xl uppercase leading-tight">
+            ¿El Negocio de<br />tu Cuenta de Luz?
+          </h1>
+          <p class="font-bold text-lg mt-2 uppercase tracking-wide opacity-90">
+            Lo que no quieren que sepas sobre los "Medidores Inteligentes"
+          </p>
+        </div>
+      </header>
+
+      <!-- Sección 1: El Problema -->
+      <section class="p-6 md:p-8 space-y-6">
+        <div class="flex flex-col md:flex-row items-center gap-6">
+          <div class="flex-1">
+            <h2
+              class="text-2xl font-bold text-yellow-500 mb-2 border-b border-gray-700 pb-2"
+            >
+              1. La Jugada Política
+            </h2>
+            <p class="text-gray-300 leading-relaxed">
+              Bajo la excusa de la "modernización", sectores políticos buscan
+              favorecer a las
+              <strong class="text-white">grandes empresas eléctricas</strong>.
+              Quieren imponer una tecnología cuyo costo real terminaremos
+              pagando nosotros, directa o indirectamente.
+            </p>
+          </div>
+          <div class="text-6xl text-gray-600">
+            <i class="fas fa-handshake-simple-slash"></i>
+          </div>
+        </div>
+
+        <!-- Flecha conectora -->
+        <div class="arrow-down opacity-50"></div>
+
+        <!-- Sección 2: Consumo Vampiro -->
+        <div
+          class="card-gradient p-6 rounded-xl border-l-4 border-red-500 relative overflow-hidden"
+        >
+          <div
+            class="absolute -right-4 -top-4 text-red-900 opacity-20 text-9xl"
+          >
+            <i class="fas fa-plug"></i>
+          </div>
+
+          <h2
+            class="text-2xl font-bold text-red-500 mb-4 flex items-center gap-2"
+          >
+            <i class="fas fa-ghost"></i> 2. El "Consumo Vampiro"
+          </h2>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div>
+              <p class="text-gray-300 mb-4 text-sm">
+                El medidor antiguo solía ignorar consumos mínimos. El nuevo
+                medidor <strong class="text-white">NO PERDONA NADA</strong>.
+              </p>
+              <ul class="space-y-2 text-sm text-gray-400">
+                <li class="flex items-center gap-2">
+                  <i class="fas fa-tv text-red-500"></i> TV apagada (luz roja)
+                </li>
+                <li class="flex items-center gap-2">
+                  <i class="fas fa-mobile-alt text-red-500"></i> Cargadores
+                  enchufados
+                </li>
+                <li class="flex items-center gap-2">
+                  <i class="fas fa-wifi text-red-500"></i> Router e Internet
+                </li>
+              </ul>
+            </div>
+            <div
+              class="flex flex-col items-center justify-center bg-black/30 rounded-lg p-4 text-center"
+            >
+              <span
+                class="text-4xl font-anton text-red-500 vampire-glow rounded-full p-2 mb-2"
+                >+10%</span
+              >
+              <span class="text-xs uppercase font-bold text-gray-400"
+                >Podría subir tu cuenta solo por tener cosas enchufadas</span
+              >
+            </div>
+          </div>
+        </div>
+
+        <!-- Sección 3: Comparativa -->
+        <div class="grid grid-cols-2 gap-4 mt-4">
+          <div class="bg-gray-800 p-4 rounded text-center opacity-50 grayscale">
+            <i class="fas fa-tachometer-alt text-4xl mb-2 text-gray-400"></i>
+            <h3 class="font-bold">Antes</h3>
+            <p class="text-xs">Medía lo justo. Tolerancia al consumo mínimo.</p>
+          </div>
+          <div
+            class="bg-gray-800 p-4 rounded text-center border border-yellow-500/50"
+          >
+            <i
+              class="fas fa-digital-tachograph text-4xl mb-2 text-yellow-500"
+            ></i>
+            <h3 class="font-bold text-yellow-500">Ahora</h3>
+            <p class="text-xs text-white">
+              Sensibilidad extrema. Tu cuenta sube aunque no uses más luz.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Llamado a la Acción -->
+      <footer class="bg-red-600 text-white p-8 text-center">
+        <h2 class="text-3xl font-anton uppercase mb-2">
+          ¡No Dejes que Decidan por Ti!
+        </h2>
+        <p class="mb-6 font-light">
+          Los proyectos de ley se votan con tu silencio. Hazte escuchar.
+        </p>
+
+        <div class="bg-white/10 p-4 rounded-lg inline-block w-full md:w-auto">
+          <p class="font-bold uppercase text-sm mb-3 text-yellow-300">
+            Pasos para defender tu bolsillo:
+          </p>
+          <ol class="text-left text-sm space-y-2 mb-4 mx-auto max-w-sm">
+            <li class="flex gap-2">
+              <span
+                class="bg-white text-red-600 rounded-full w-5 h-5 flex items-center justify-center font-bold text-xs flex-shrink-0"
+                >1</span
+              >
+              Identifica a tu diputado de distrito.
+            </li>
+            <li class="flex gap-2">
+              <span
+                class="bg-white text-red-600 rounded-full w-5 h-5 flex items-center justify-center font-bold text-xs flex-shrink-0"
+                >2</span
+              >
+              Escríbele exigiendo rechazo a la obligatoriedad.
+            </li>
+            <li class="flex gap-2">
+              <span
+                class="bg-white text-red-600 rounded-full w-5 h-5 flex items-center justify-center font-bold text-xs flex-shrink-0"
+                >3</span
+              >
+              Comparte esta información.
+            </li>
+          </ol>
+
+          <a
+            href="https://www.camara.cl/diputados/diputados.aspx"
+            target="_blank"
+            class="inline-block bg-white text-red-600 hover:bg-yellow-400 hover:text-black transition-colors px-8 py-3 rounded-full font-bold uppercase shadow-lg text-sm md:text-base"
+          >
+            <i class="fas fa-search-location mr-2"></i> Encuentra a tu Diputado
+            Aquí
+          </a>
+        </div>
+
+        <p class="mt-6 text-xs opacity-75">
+          #NoAlMedidorObligatorio #CuentaJusta #EnergiaTransparente
+        </p>
+      </footer>
+    </main>
+
+    <p class="text-gray-500 text-xs mt-4 max-w-lg text-center">
+      Esta infografía es informativa. Consulta siempre las fuentes oficiales del
+      Congreso y la CNE para el estado actual de la legislación.
+    </p>
+  </body>
+</html>
